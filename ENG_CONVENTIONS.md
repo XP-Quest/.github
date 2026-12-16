@@ -285,10 +285,12 @@ so a fresh session, on any host, sees them.
 
 ## Board structure
 
-Two GitHub Projects at the org level:
+One GitHub Project at the org level, **Product & Platform**, tracks every issue, SR&ED and engineering alike. The `sred` and `wp1` … `wp6` labels identify SR&ED issues.
 
-1. **R&D / AI Engine** — all SR&ED research and experiment issues. Custom fields: Uncertainty (WP1–WP6), Phase.
-2. **Product & Platform** — non-SR&ED engineering. Custom fields: Area, Priority.
+Custom fields:
+
+- Area, Priority — engineering issues.
+- Uncertainty (the work package, WP1–WP6 or Cross-cutting), Phase — SR&ED issues. Uncertainty matches the issue's `wpN` label.
 
 ## SR&ED
 
