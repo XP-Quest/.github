@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Close issues named by closing keywords in the PR body
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             // Mirror GitHub's grammar: keyword, optional colon, mandatory
